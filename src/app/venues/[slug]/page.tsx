@@ -5,6 +5,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Separator } from '@/components/ui/separator';
 import { AspectRatio } from '@radix-ui/react-aspect-ratio';
 import type { Metadata } from 'next';
+import { Film, Image as ImageIcon } from 'lucide-react';
 
 type VenuePageProps = {
   params: {
@@ -41,11 +42,15 @@ export default function VenuePage({ params }: VenuePageProps) {
     notFound();
   }
 
-  const galleryImages = Array.from({ length: 9 }, (_, i) => ({
+  const galleryImages = Array.from({ length: 6 }, (_, i) => ({
     id: i + 1,
     src: `https://picsum.photos/800/600?random=${venue.id * 10 + i}`,
     alt: `Event at ${venue.name} ${i + 1}`,
     hint: 'event photography'
+  }));
+
+  const galleryVideos = Array.from({ length: 2 }, (_, i) => ({
+    id: i + 1,
   }));
 
   return (
@@ -80,20 +85,42 @@ export default function VenuePage({ params }: VenuePageProps) {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {galleryImages.map((image) => (
-              <div key={image.id} className="overflow-hidden rounded-lg group">
-                <AspectRatio ratio={4 / 3}>
-                  <Image
-                    src={image.src}
-                    alt={image.alt}
-                    fill
-                    data-ai-hint={image.hint}
-                    className="object-cover transition-transform duration-300 group-hover:scale-105"
-                  />
-                </AspectRatio>
-              </div>
-            ))}
+          <div className="space-y-12">
+            <div>
+                <h3 className="text-2xl font-headline mb-6 flex items-center justify-center gap-2"><ImageIcon className="h-6 w-6" /> Photos</h3>
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                {galleryImages.map((image) => (
+                    <div key={image.id} className="overflow-hidden rounded-lg group">
+                    <AspectRatio ratio={4 / 3}>
+                        <Image
+                        src={image.src}
+                        alt={image.alt}
+                        fill
+                        data-ai-hint={image.hint}
+                        className="object-cover transition-transform duration-300 group-hover:scale-105"
+                        />
+                    </AspectRatio>
+                    </div>
+                ))}
+                </div>
+            </div>
+
+            <div>
+                <h3 className="text-2xl font-headline mb-6 flex items-center justify-center gap-2"><Film className="h-6 w-6" /> Videos</h3>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    {galleryVideos.map((video) => (
+                        <div key={video.id} className="overflow-hidden rounded-lg group">
+                             <AspectRatio ratio={16 / 9} className="bg-muted flex items-center justify-center">
+                                <div className="text-center text-muted-foreground">
+                                    <Film className="h-16 w-16 mx-auto mb-2" />
+                                    <p>Video placeholder {video.id}</p>
+                                    <p className="text-sm">You can add your video here.</p>
+                                </div>
+                            </AspectRatio>
+                        </div>
+                    ))}
+                </div>
+            </div>
           </div>
         </CardContent>
       </Card>
