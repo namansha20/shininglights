@@ -8,8 +8,10 @@ export default function HeroSection() {
       <AnimatedBackground />
       <div className="relative z-10 p-4 flex flex-col items-center">
         <div className="bg-background/70 dark:bg-background/50 backdrop-blur-sm p-8 rounded-lg shadow-2xl">
-          <h1 className="text-5xl md:text-7xl font-headline font-bold text-primary dark:text-primary-foreground tracking-tight">
-            The Shining Lights
+          <h1 className="text-5xl md:text-7xl font-headline font-bold tracking-tight">
+            <span className="text-red-500">The</span>{' '}
+            <span className="text-white">Shining</span>{' '}
+            <span className="text-blue-500">Lights</span>
           </h1>
           <p className="mt-4 max-w-2xl text-lg md:text-xl text-foreground/80">
             Crafting unforgettable moments with elegance and style. Your dream event starts here.

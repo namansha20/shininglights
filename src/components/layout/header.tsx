@@ -28,7 +28,7 @@ export function Header() {
           <span className="font-bold font-headline text-lg">
             <span className="text-red-500">The</span>{' '}
             <span className="text-white">Shining</span>{' '}
-            <span className="text-red-500">Lights</span>
+            <span className="text-blue-500">Lights</span>
           </span>
         </Link>
         <nav className="hidden md:flex flex-1 items-center space-x-6 text-sm font-medium">
@@ -58,7 +58,7 @@ export function Header() {
                   <span className="font-bold font-headline text-lg">
                     <span className="text-red-500">The</span>{' '}
                     <span className="text-foreground">Shining</span>{' '}
-                    <span className="text-red-500">Lights</span>
+                    <span className="text-blue-500">Lights</span>
                   </span>
                 </Link>
                 <nav className="flex flex-col items-start space-y-4 text-lg font-medium">
