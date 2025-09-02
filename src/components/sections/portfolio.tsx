@@ -3,16 +3,16 @@ import Link from "next/link";
 import { Card, CardContent, CardFooter } from "@/components/ui/card";
 
 const venues = [
-  { id: 1, name: "Fairmount", slug: "fairmount", src: "https://picsum.photos/600/400?random=1", hint: "luxury hotel" },
-  { id: 2, name: "Ananta", slug: "ananta", src: "https://picsum.photos/600/400?random=2", hint: "resort exterior" },
-  { id: 3, name: "Jai Bagh", slug: "jai-bagh", src: "https://picsum.photos/600/400?random=3", hint: "palace garden" },
-  { id: 4, name: "Anantara", slug: "anantara", src: "https://picsum.photos/600/400?random=4", hint: "villa pool" },
-  { id: 5, name: "Suryagarh", slug: "suryagarh", src: "https://picsum.photos/600/400?random=5", hint: "desert fortress" },
-  { id: 6, name: "Bhanwar Palace", slug: "bhanwar-palace", src: "https://picsum.photos/600/400?random=6", hint: "heritage hotel" },
-  { id: 7, name: "Taj Gorbandh", slug: "taj-gorbandh", src: "https://picsum.photos/600/400?random=7", hint: "royal architecture" },
-  { id: 8, name: "Govindgarh", slug: "govindgarh", src: "https://picsum.photos/600/400?random=8", hint: "lakeside palace" },
-  { id: 9, name: "Taj Aravali", slug: "taj-aravali", src: "https://picsum.photos/600/400?random=9", hint: "mountain resort" },
-  { id: 10, name: "Hyatt Palace", slug: "hyatt-palace", src: "https://picsum.photos/600/400?random=10", hint: "modern hotel" },
+  { id: 1, name: "Fairmount", slug: "fairmount", src: "https://picsum.photos/600/400?random=1", hint: "luxury hotel", gallery: ["/placeholder-1.jpg", "/placeholder-2.jpg", "/placeholder-3.jpg", "/placeholder-4.jpg", "/placeholder-5.jpg", "/placeholder-6.jpg"] },
+  { id: 2, name: "Ananta", slug: "ananta", src: "https://picsum.photos/600/400?random=2", hint: "resort exterior", gallery: ["/placeholder-1.jpg", "/placeholder-2.jpg", "/placeholder-3.jpg", "/placeholder-4.jpg", "/placeholder-5.jpg", "/placeholder-6.jpg"] },
+  { id: 3, name: "Jai Bagh", slug: "jai-bagh", src: "https://picsum.photos/600/400?random=3", hint: "palace garden", gallery: ["/placeholder-1.jpg", "/placeholder-2.jpg", "/placeholder-3.jpg", "/placeholder-4.jpg", "/placeholder-5.jpg", "/placeholder-6.jpg"] },
+  { id: 4, name: "Anantara", slug: "anantara", src: "https://picsum.photos/600/400?random=4", hint: "villa pool", gallery: ["/placeholder-1.jpg", "/placeholder-2.jpg", "/placeholder-3.jpg", "/placeholder-4.jpg", "/placeholder-5.jpg", "/placeholder-6.jpg"] },
+  { id: 5, name: "Suryagarh", slug: "suryagarh", src: "https://picsum.photos/600/400?random=5", hint: "desert fortress", gallery: ["/placeholder-1.jpg", "/placeholder-2.jpg", "/placeholder-3.jpg", "/placeholder-4.jpg", "/placeholder-5.jpg", "/placeholder-6.jpg"] },
+  { id: 6, name: "Bhanwar Palace", slug: "bhanwar-palace", src: "https://picsum.photos/600/400?random=6", hint: "heritage hotel", gallery: ["/placeholder-1.jpg", "/placeholder-2.jpg", "/placeholder-3.jpg", "/placeholder-4.jpg", "/placeholder-5.jpg", "/placeholder-6.jpg"] },
+  { id: 7, name: "Taj Gorbandh", slug: "taj-gorbandh", src: "https://picsum.photos/600/400?random=7", hint: "royal architecture", gallery: ["/placeholder-1.jpg", "/placeholder-2.jpg", "/placeholder-3.jpg", "/placeholder-4.jpg", "/placeholder-5.jpg", "/placeholder-6.jpg"] },
+  { id: 8, name: "Govindgarh", slug: "govindgarh", src: "https://picsum.photos/600/400?random=8", hint: "lakeside palace", gallery: ["/placeholder-1.jpg", "/placeholder-2.jpg", "/placeholder-3.jpg", "/placeholder-4.jpg", "/placeholder-5.jpg", "/placeholder-6.jpg"] },
+  { id: 9, name: "Taj Aravali", slug: "taj-aravali", src: "https://picsum.photos/600/400?random=9", hint: "mountain resort", gallery: ["/placeholder-1.jpg", "/placeholder-2.jpg", "/placeholder-3.jpg", "/placeholder-4.jpg", "/placeholder-5.jpg", "/placeholder-6.jpg"] },
+  { id: 10, name: "Hyatt Palace", slug: "hyatt-palace", src: "https://picsum.photos/600/400?random=10", hint: "modern hotel", gallery: ["/placeholder-1.jpg", "/placeholder-2.jpg", "/placeholder-3.jpg", "/placeholder-4.jpg", "/placeholder-5.jpg", "/placeholder-6.jpg"] },
 ];
 
 export const venueData = venues;

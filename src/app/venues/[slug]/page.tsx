@@ -42,9 +42,9 @@ export default function VenuePage({ params }: VenuePageProps) {
     notFound();
   }
 
-  const galleryImages = Array.from({ length: 6 }, (_, i) => ({
+  const galleryImages = (venue.gallery || []).map((src, i) => ({
     id: i + 1,
-    src: `https://picsum.photos/800/600?random=${venue.id * 10 + i}`,
+    src: src,
     alt: `Event at ${venue.name} ${i + 1}`,
     hint: 'event photography'
   }));
@@ -95,7 +95,8 @@ export default function VenuePage({ params }: VenuePageProps) {
                         <Image
                         src={image.src}
                         alt={image.alt}
-                        fill
+                        width={800}
+                        height={600}
                         data-ai-hint={image.hint}
                         className="object-cover transition-transform duration-300 group-hover:scale-105"
                         />
