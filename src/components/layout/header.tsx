@@ -11,7 +11,6 @@ import { CustomLogo } from "../icons/custom-logo";
 
 const navLinks = [
   { href: "/#portfolio", label: "Portfolio" },
-  { href: "/#packages", label: "Packages" },
   { href: "/#booking", label: "Booking" },
   { href: "/services", label: "Services" },
   { href: "/contact", label: "Contact" },
@@ -28,7 +27,7 @@ export function Header() {
           <span className="font-bold font-headline text-lg">
             <span className="text-red-500">The</span>{' '}
             <span className="text-white">Shining</span>{' '}
-            <span className="text-blue-500">Lights</span>
+            <span className="text-red-500">Lights</span>
           </span>
         </Link>
         <nav className="hidden md:flex flex-1 items-center space-x-6 text-sm font-medium">
