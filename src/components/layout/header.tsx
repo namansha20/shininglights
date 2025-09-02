@@ -25,7 +25,11 @@ export function Header() {
       <div className="container flex h-16 items-center">
         <Link href="/" className="mr-6 flex items-center space-x-2">
           <CustomLogo className="h-10 w-auto" />
-          <span className="font-bold font-headline text-lg">The Shining Lights</span>
+          <span className="font-bold font-headline text-lg">
+            <span className="text-red-500">The</span>{' '}
+            <span className="text-white">Shining</span>{' '}
+            <span className="text-red-500">Lights</span>
+          </span>
         </Link>
         <nav className="hidden md:flex flex-1 items-center space-x-6 text-sm font-medium">
           {navLinks.map((link) => (
@@ -51,7 +55,11 @@ export function Header() {
               <div className="flex flex-col h-full py-6">
                 <Link href="/" className="mb-8 flex items-center space-x-2" onClick={() => setSheetOpen(false)}>
                   <CustomLogo className="h-10 w-auto" />
-                  <span className="font-bold font-headline text-lg">The Shining Lights</span>
+                  <span className="font-bold font-headline text-lg">
+                    <span className="text-red-500">The</span>{' '}
+                    <span className="text-foreground">Shining</span>{' '}
+                    <span className="text-red-500">Lights</span>
+                  </span>
                 </Link>
                 <nav className="flex flex-col items-start space-y-4 text-lg font-medium">
                   {navLinks.map((link) => (

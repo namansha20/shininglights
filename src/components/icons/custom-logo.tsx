@@ -4,9 +4,9 @@ export function CustomLogo({ className, ...props }: React.HTMLAttributes<HTMLDiv
   return (
     <div className={cn("relative", className)} {...props}>
       <img 
-        src="/IMG_6051.png" 
+        src="/IMG_6051.PNG" 
         alt="The Shining Lights Logo" 
-        style={{objectFit: "contain", width: "100%", height: "100%"}}
+        style={{objectFit: "contain", width: "150%", height: "120%"}}
       />
     </div>
   );
