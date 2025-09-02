@@ -98,7 +98,7 @@ export default function VenuePage({ params }: VenuePageProps) {
                         width={800}
                         height={600}
                         data-ai-hint={image.hint}
-                        className="object-cover transition-transform duration-300 group-hover:scale-105"
+                        className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                         />
                     </AspectRatio>
                     </div>
