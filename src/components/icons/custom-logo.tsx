@@ -1,16 +1,12 @@
-import Image from "next/image";
 import { cn } from "@/lib/utils";
 
 export function CustomLogo({ className, ...props }: React.HTMLAttributes<HTMLDivElement>) {
   return (
     <div className={cn("relative", className)} {...props}>
-      <Image 
+      <img 
         src="/IMG_6051.png" 
         alt="The Shining Lights Logo" 
-        fill
-        style={{objectFit: "contain"}}
-        sizes="50px"
-        priority
+        style={{objectFit: "contain", width: "100%", height: "100%"}}
       />
     </div>
   );
