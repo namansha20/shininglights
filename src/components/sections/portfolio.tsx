@@ -3,8 +3,8 @@ import Link from "next/link";
 import { Card, CardContent, CardFooter } from "@/components/ui/card";
 
 const venues = [
-  { id: 1, name: "Fairmount", slug: "fairmount", src: "/FairmontFront.webp", hint: "resort exterior", gallery: ["/Fairmont1.png", "/Fairmont2.png", "/Fairmont3.png", "/Fairmont3.png", "/Fairmont4.png", "/placeholder-5.jpg", "/placeholder-6.jpg"]},
-  { id: 2, name: "Ananta", slug: "ananta", src: "https://picsum.photos/600/400?random=2", hint: "resort exterior", gallery: ["/placeholder-1.jpg", "/placeholder-2.jpg", "/placeholder-3.jpg", "/placeholder-4.jpg", "/placeholder-5.jpg", "/placeholder-6.jpg"] },
+  { id: 1, name: "Fairmount", slug: "fairmount", src: "/FairmontFront.webp", hint: "resort exterior", gallery: ["/Fairmont1.png", "/Fairmont2.png", "/Fairmont3.png", "/Fairmont3.png", "/Fairmont4.png",]},
+  { id: 2, name: "Ananta", slug: "ananta", src: "/anantaraFront.jpg", hint: "resort exterior", gallery: ["/placeholder-1.jpg", "/placeholder-2.jpg", "/placeholder-3.jpg", "/placeholder-4.jpg", "/placeholder-5.jpg", "/placeholder-6.jpg"] },
   { id: 3, name: "Jai Bagh", slug: "jai-bagh", src: "https://picsum.photos/600/400?random=3", hint: "palace garden", gallery: ["/placeholder-1.jpg", "/placeholder-2.jpg", "/placeholder-3.jpg", "/placeholder-4.jpg", "/placeholder-5.jpg", "/placeholder-6.jpg"] },
   { id: 4, name: "Anantara", slug: "anantara", src: "https://picsum.photos/600/400?random=4", hint: "villa pool", gallery: ["/placeholder-1.jpg", "/placeholder-2.jpg", "/placeholder-3.jpg", "/placeholder-4.jpg", "/placeholder-5.jpg", "/placeholder-6.jpg"] },
   { id: 5, name: "Suryagarh", slug: "suryagarh", src: "https://picsum.photos/600/400?random=5", hint: "desert fortress", gallery: ["/placeholder-1.jpg", "/placeholder-2.jpg", "/placeholder-3.jpg", "/placeholder-4.jpg", "/placeholder-5.jpg", "/placeholder-6.jpg"] },
