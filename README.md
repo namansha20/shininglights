@@ -1,6 +1,7 @@
-# Firebase Studio
+# shininglights
 
-This is a NextJS starter in Firebase Studio.
+@namansharma
+
 
 To get started, take a look at src/app/page.tsx.
 # shininglights
