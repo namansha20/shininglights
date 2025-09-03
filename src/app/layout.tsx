@@ -5,6 +5,7 @@ import { Footer } from '@/components/layout/footer'
 import { Toaster } from '@/components/ui/toaster'
 import Chatbot from '@/components/chatbot'
 import './globals.css'
+import AnimatedCursor from '@/components/animated-cursor'
 
 export const metadata: Metadata = {
   title: 'The Shining Lights - Premier Event Planning',
@@ -31,6 +32,7 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
+          <AnimatedCursor />
           <Header />
           <main className="flex-1">{children}</main>
           <Footer />
