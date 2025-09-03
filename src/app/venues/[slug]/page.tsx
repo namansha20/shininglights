@@ -91,12 +91,12 @@ export default function VenuePage({ params }: VenuePageProps) {
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 {galleryImages.map((image) => (
                     <div key={image.id} className="overflow-hidden rounded-lg group">
-                    <AspectRatio ratio={4 / 3}>
+                    <AspectRatio ratio={5 / 7}>
                         <Image
                         src={image.src}
                         alt={image.alt}
-                        width={800}
-                        height={600}
+                        width={500}
+                        height={700}
                         data-ai-hint={image.hint}
                         className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                         />
