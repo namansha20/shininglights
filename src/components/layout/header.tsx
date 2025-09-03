@@ -11,6 +11,7 @@ import { CustomLogo } from "../icons/custom-logo";
 
 const navLinks = [
   { href: "/#portfolio", label: "Portfolio" },
+  { href: "/gallery", label: "Gallery" },
   { href: "/#booking", label: "Booking" },
   { href: "/services", label: "Services" },
   { href: "/contact", label: "Contact" },
