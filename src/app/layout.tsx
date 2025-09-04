@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { ThemeProvider } from '@/components/theme-provider'
+import { AuthProvider } from '@/contexts/AuthContext'
 import { Header } from '@/components/layout/header'
 import { Footer } from '@/components/layout/footer'
 import { Toaster } from '@/components/ui/toaster'
@@ -8,9 +9,9 @@ import './globals.css'
 import AnimatedCursor from '@/components/animated-cursor'
 
 export const metadata: Metadata = {
-  title: 'The Shining Lights - Premier Event Planning',
-  description: 'The Shining Lights offers premier event planning services for weddings, corporate events, and parties. Let us make your event unforgettable.',
-  keywords: ['event planning', 'weddings', 'corporate events', 'party planner', 'The Shining Lights'],
+  title: 'School Management System - Shining Lights',
+  description: 'Comprehensive school management system for students, teachers, and administrators. Track performance, manage classes, and monitor progress.',
+  keywords: ['school management', 'education', 'student tracking', 'performance analytics', 'grade management'],
 };
 
 export default function RootLayout({
@@ -32,12 +33,14 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-          <AnimatedCursor />
-          <Header />
-          <main className="flex-1">{children}</main>
-          <Footer />
-          <Chatbot />
-          <Toaster />
+          <AuthProvider>
+            <AnimatedCursor />
+            <Header />
+            <main className="flex-1">{children}</main>
+            <Footer />
+            <Chatbot />
+            <Toaster />
+          </AuthProvider>
         </ThemeProvider>
       </body>
     </html>
